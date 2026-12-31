@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="paper" gradientUnits="userSpaceOnUse" x2="0" y2="1024">
+      <stop offset="0" stop-color="#faf8f5"/>
+      <stop offset=".6" stop-color="#f7f4ed"/>
+      <stop offset="1" stop-color="#f2ede3"/>
+    </linearGradient>
+    <radialGradient id="glow" gradientUnits="userSpaceOnUse" cx="512" cy="383" r="446">
+      <stop offset="0" stop-color="#f5b82e" stop-opacity=".075"/>
+      <stop offset=".65" stop-color="#e5a35b" stop-opacity=".022"/>
+      <stop offset="1" stop-color="#e5a35b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="espresso" gradientUnits="userSpaceOnUse" x2="0" y1="136.74" y2="508.16">
+      <stop offset="0" stop-color="#2b2724"/>
+      <stop offset=".64" stop-color="#23201e"/>
+      <stop offset="1" stop-color="#1b1816"/>
+    </linearGradient>
+    <linearGradient id="paw-light" gradientUnits="userSpaceOnUse" x2="0" y1="457.62" y2="572">
+      <stop offset="0" stop-color="#282421"/>
+      <stop offset=".55" stop-color="#211e1c"/>
+      <stop offset="1" stop-color="#191614"/>
+    </linearGradient>
+    <linearGradient id="gold" gradientUnits="userSpaceOnUse" x2="0" y1="300.015" y2="413.065">
+      <stop offset="0" stop-color="#fdd35c"/>
+      <stop offset=".6" stop-color="#f5b82e"/>
+      <stop offset="1" stop-color="#e49e1c"/>
+    </linearGradient>
+    <linearGradient id="sand" gradientUnits="userSpaceOnUse" x2="0" y1="496" y2="886">
+      <stop offset="0" stop-color="#f4ede2"/>
+      <stop offset=".36" stop-color="#e7ddcc"/>
+      <stop offset="1" stop-color="#d8cab4"/>
+    </linearGradient>
+    <linearGradient id="edge" gradientUnits="userSpaceOnUse" x2="0" y1="496" y2="886">
+      <stop offset="0" stop-color="#d7cab5"/>
+      <stop offset=".38" stop-color="#cbb99f"/>
+      <stop offset="1" stop-color="#b5a085"/>
+    </linearGradient>
+    <linearGradient id="rim" gradientUnits="userSpaceOnUse" x2="0" y1="590" y2="644">
+      <stop offset="0" stop-color="#fffdf9"/>
+      <stop offset="1" stop-color="#fffdf9" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="amber" gradientUnits="userSpaceOnUse" x2="0" y1="632" y2="784">
+      <stop offset="0" stop-color="#f0aa54"/>
+      <stop offset="1" stop-color="#ce7e30"/>
+    </linearGradient>
+    <linearGradient id="terra" gradientUnits="userSpaceOnUse" x2="0" y1="632" y2="784">
+      <stop offset="0" stop-color="#df744a"/>
+      <stop offset="1" stop-color="#b74c27"/>
+    </linearGradient>
+    <linearGradient id="obsidian" gradientUnits="userSpaceOnUse" x2="0" y1="632" y2="784">
+      <stop offset="0" stop-color="#3a3531"/>
+      <stop offset="1" stop-color="#211e1b"/>
+    </linearGradient>
+    <linearGradient id="bevel" gradientUnits="userSpaceOnUse" x2="0" y1="632" y2="784">
+      <stop offset="0" stop-color="#fffaf2"/>
+      <stop offset=".42" stop-color="#fffaf2" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="dock-shadow-ambient" filterUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="18"/>
+      <feOffset dy="21"/>
+      <feColorMatrix values="0 0 0 0 .18  0 0 0 0 .13  0 0 0 0 .08  0 0 0 .14 0"/>
+    </filter>
+    <filter id="dock-shadow-contact" filterUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="5"/>
+      <feOffset dy="6"/>
+      <feColorMatrix values="0 0 0 0 .18  0 0 0 0 .13  0 0 0 0 .08  0 0 0 .085 0"/>
+    </filter>
+    <filter id="tile-shadow" filterUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="7"/>
+      <feOffset dy="7"/>
+      <feColorMatrix values="0 0 0 0 .18  0 0 0 0 .13  0 0 0 0 .08  0 0 0 .15 0"/>
+    </filter>
+    <rect id="dock" x="112" y="496" width="800" height="390" rx="90"/>
+    <clipPath id="dock-clip">
+      <rect x="114" y="498" width="796" height="386" rx="88"/>
+    </clipPath>
+    <g id="paws">
+      <ellipse cx="331.12" cy="514.81" rx="73.15" ry="57.19"/>
+      <ellipse cx="692.88" cy="514.81" rx="73.15" ry="57.19"/>
+    </g>
+    <g id="tiles">
+      <rect x="228" y="632" width="152" height="152" rx="38" fill="url(#amber)"/>
+      <rect x="418" y="632" width="152" height="152" rx="38" fill="url(#terra)"/>
+      <rect x="644" y="632" width="152" height="152" rx="38" fill="url(#obsidian)"/>
+    </g>
+  </defs>
+
+  <rect width="1024" height="1024" fill="url(#paper)"/>
+  <rect width="1024" height="1024" fill="url(#glow)"/>
+
+  <use href="#dock" filter="url(#dock-shadow-ambient)"/>
+  <use href="#dock" filter="url(#dock-shadow-contact)"/>
+
+  <path fill="url(#espresso)" d="
+    M512 226.2
+    C558.55 226.2 591.8 215.56 621.06 190.29
+    C652.98 163.69 682.24 133.1 707.51 137.09
+    C730.12 141.08 743.42 167.68 747.41 218.22
+    C752.73 264.77 754.06 311.32 764.7 361.86
+    C775.34 409.74 771.35 462.94 754.06 508.16
+    H269.94
+    C252.65 462.94 248.66 409.74 259.3 361.86
+    C269.94 311.32 271.27 264.77 276.59 218.22
+    C280.58 167.68 293.88 141.08 316.49 137.09
+    C341.76 133.1 371.02 163.69 402.94 190.29
+    C432.2 215.56 465.45 226.2 512 226.2Z"/>
+
+  <ellipse cx="402.94" cy="356.54" rx="47.215" ry="56.525" fill="url(#gold)"/>
+  <ellipse cx="621.06" cy="356.54" rx="47.215" ry="56.525" fill="url(#gold)"/>
+  <circle cx="384.32" cy="333.93" r="15.295" fill="#fffdf5"/>
+  <circle cx="602.44" cy="333.93" r="15.295" fill="#fffdf5"/>
+
+  <path fill="#f0dec4" d="
+    M485.4 421.71
+    C485.4 411.07 538.6 411.07 538.6 421.71
+    C538.6 435.01 521.31 448.31 512 448.31
+    C502.69 448.31 485.4 435.01 485.4 421.71Z"/>
+
+  <use href="#dock" fill="url(#edge)"/>
+
+  <g clip-path="url(#dock-clip)">
+    <use href="#dock" fill="url(#sand)"/>
+    <path fill="none" stroke="url(#rim)" stroke-width="36" d="
+      M102 644V586
+      A100 100 0 0 1 202 486
+      H229.97
+      C230.306991296 486 230.643982591 486 230.980916951 486.006194353
+      A27.5 27.5 0 0 1 257.973660913 513.18962333
+      C257.979787538 513.729725722 257.97 514.269862861 257.97 514.81
+      A73.15 57.19 0 0 0 331.12 572
+      A73.15 57.19 0 0 0 404.27 514.81
+      C404.27 514.269862861 404.260212462 513.729725722 404.266339087 513.18962333
+      A27.5 27.5 0 0 1 431.259083049 486.006194353
+      C431.596017409 486 431.933008704 486 432.27 486
+      H591.73
+      C592.066991296 486 592.403982591 486 592.740916951 486.006194353
+      A27.5 27.5 0 0 1 619.733660913 513.18962333
+      C619.739787538 513.729725722 619.73 514.269862861 619.73 514.81
+      A73.15 57.19 0 0 0 692.88 572
+      A73.15 57.19 0 0 0 766.03 514.81
+      C766.03 514.269862861 766.020212462 513.729725722 766.026339087 513.18962333
+      A27.5 27.5 0 0 1 793.019083049 486.006194353
+      C793.356017409 486 793.693008704 486 794.03 486
+      H822
+      A100 100 0 0 1 922 586
+      V644"/>
+  </g>
+
+  <use href="#paws" fill="url(#paw-light)"/>
+
+  <path d="M308.51 516.76V554M353.73 516.76V554M670.27 516.76V554M715.49 516.76V554" fill="none" stroke="#f5e9d8" stroke-width="18.62" stroke-linecap="round"/>
+
+  <use href="#tiles" filter="url(#tile-shadow)"/>
+  <use href="#tiles"/>
+
+  <g fill="none" stroke="url(#bevel)" stroke-width="2" stroke-opacity=".38">
+    <rect x="229" y="633" width="150" height="150" rx="37"/>
+    <rect x="419" y="633" width="150" height="150" rx="37"/>
+    <rect x="645" y="633" width="150" height="150" rx="37" stroke-opacity=".2"/>
+  </g>
+
+  <rect x="602" y="656" width="10" height="104" rx="5" fill="#96846d" opacity=".72"/>
+  <circle cx="494" cy="828" r="10" fill="#23201e"/>
+</svg>

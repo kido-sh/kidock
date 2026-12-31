@@ -1,0 +1,62 @@
+KiDockCore Proprietary Binary License
+Copyright (c) 2027 Cocoa. All rights reserved.
+
+This license governs your use of the prebuilt KiDockCore software components
+distributed alongside KiDock releases, including KiDockCore.xcframework,
+libKiDockCore.a, its accompanying public bridge headers marked under this
+license, and the bundled libKido*.dylib and libswiftAppKit.dylib compatibility
+runtime binaries (collectively, "KiDockCore").
+
+The KiDock app shell, Launchpad, customizable HUD, input layer, settings,
+missing-symbol reporter, and build scripts in this repository are separately
+licensed under the Apache License, Version 2.0 (see LICENSE).
+
+1. Permitted Personal and Local Development Use
+
+Subject to the terms of this license, Cocoa grants you a non-exclusive,
+non-transferable, revocable, royalty-free license to:
+
+  (a) Download and run official KiDock packages containing KiDockCore on
+      devices you own or control for personal, non-commercial use.
+  (b) Download KiDockCore.xcframework to build KiDock from source locally
+      using Xcode, Make, or compatible Apple developer toolchains, sign the
+      resulting application bundle for your own personal devices, and
+      experiment locally with modified versions of the Apache-2.0 KiDock shell.
+
+2. Restrictions
+
+Except as expressly permitted in Section 1 or required by mandatory applicable
+law (see Section 3), you may not:
+
+  (a) Redistribute, host, mirror, sublicense, sell, rent, lease, or publish
+      KiDockCore (in whole or in part, standalone or bundled inside another
+      application, IPA, TIPA, framework, or package) without prior written
+      permission from Cocoa.
+  (b) Repackage, rebrand, or incorporate KiDockCore into any commercial
+      product, paid app, app store submission, or third-party distribution
+      channel.
+  (c) Remove, obscure, or alter any copyright or proprietary license notice
+      embedded in KiDockCore or its accompanying files.
+
+3. Statutory Interoperability Carve-Out
+
+Nothing in this license limits or restricts rights that cannot be waived by
+contract under mandatory applicable law, including statutory rights to observe,
+study, test, or decompile software solely to the extent strictly necessary to
+achieve interoperability with an independently created program (such as Article
+6 of EU Directive 2009/24/EC or 17 U.S.C. 1201(f)), or to inspect published
+checksums and symbol manifests for security and privacy verification.
+
+4. No Warranty and Limitation of Liability
+
+KIDOCKCORE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL COCOA
+OR CONTRIBUTORS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN
+CONNECTION WITH KIDOCKCORE OR THE USE OR OTHER DEALINGS IN KIDOCKCORE.
+
+5. Contact
+
+For redistribution or commercial licensing inquiries, contact Cocoa via the
+repository maintainer channels listed on https://github.com/kido-sh/kidock.

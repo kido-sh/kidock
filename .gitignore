@@ -1,0 +1,11 @@
+build/
+vendor/
+DerivedData/
+.DS_Store
+*.ipa
+*.tipa
+*.xcframework
+*.xcframework.zip
+*.xcuserdata
+*.o
+*.dSYM

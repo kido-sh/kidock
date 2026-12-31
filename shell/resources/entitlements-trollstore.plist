@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Safe TrollStore entitlements for iPadOS 16.0-16.6.1, 16.7 RC, 17.0.
+  Strictly excludes PPL-banned entitlements (dynamic-codesigning,
+  com.apple.private.cs.debugger, com.apple.private.skip-library-validation)
+  and keeps normal app sandbox/container isolation intact.
+-->
+<plist version="1.0">
+<dict>
+	<key>application-identifier</key>
+	<string>TROLLSTORE.sh.kido.kidock</string>
+	<key>get-task-allow</key>
+	<true/>
+	<key>com.apple.developer.kernel.increased-memory-limit</key>
+	<true/>
+	<key>com.apple.developer.kernel.extended-virtual-addressing</key>
+	<true/>
+</dict>
+</plist>
